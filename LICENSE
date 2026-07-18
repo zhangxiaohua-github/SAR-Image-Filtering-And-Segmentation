@@ -1,0 +1,19 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Copyright (c) 2026 Peng Zhang, Yan Chen, Yunping Chen, and contributors
+
+This repository contains documentation, algorithm descriptions, and paper
+references for two software tools (Filter, SSR_FCM). The documentation
+content authored in this repository (README files and related markdown
+documents) is licensed under the Creative Commons Attribution-NonCommercial
+4.0 International License. To view a copy of this license, visit
+https://creativecommons.org/licenses/by-nc/4.0/
+
+The included paper PDFs (docs/paper.pdf in each subdirectory) remain the
+copyright of their original authors and IEEE, and are included here solely
+for educational and reference purposes. Redistribution of the PDFs should
+comply with the applicable IEEE copyright policy.
+
+The software tools described in this repository (Filter, SSR_FCM) are NOT
+distributed as part of this repository and are NOT covered by this license.
+Their licensing terms are determined solely by the software distributor.
