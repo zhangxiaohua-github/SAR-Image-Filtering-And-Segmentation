@@ -1,6 +1,6 @@
 # SAR / PolSAR Image Processing Software Documentation
 
-This repository collects algorithm documentation for two **software tools** targeting Synthetic Aperture Radar (SAR) / fully polarimetric SAR (PolSAR) image processing. Both were developed by a team at the School of Automation Engineering, University of Electronic Science and Technology of China (UESTC), and each corresponds to a conference paper published at IEEE IGARSS.
+This repository collects algorithm documentation for two **software tools** targeting SAR / (PolSAR) image processing. Both were developed by a team at the School of Automation Engineering, University of Electronic Science and Technology of China (UESTC), and each corresponds to a conference paper published at IEEE IGARSS.
 
 > ⚠️ **Important note: this repository does not contain any source code.** `Filter` and `SSR_FCM` are both already-packaged standalone software tools (executables). The purpose of this repository is to document the algorithmic principles, paper references, and use cases behind them, so users can understand the technical background before obtaining the software itself and judge whether it fits their data and task. The installers/executables are not distributed with this repository — see the [Obtaining the Software](#obtaining-the-software) section below.
 
