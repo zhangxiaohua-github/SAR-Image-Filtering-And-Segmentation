@@ -58,19 +58,3 @@ See [`SSR_FCM/README.md`](SSR_FCM/README.md) for details, and [`SSR_FCM/docs/pap
     └── docs/
         └── paper.pdf         # Corresponding IGARSS 2022 paper
 ```
-
-## Obtaining the Software
-
-`Filter` and `SSR_FCM` are independently packaged software tools; this repository only provides documentation and algorithm descriptions, not the executables. To obtain the software itself, please contact the authors:
-
-- Peng Zhang: zhang_peng@std.uestc.edu.cn
-- Yan Chen: yanchen@uestc.edu.cn
-- Affiliation: School of Automation Engineering, University of Electronic Science and Technology of China (UESTC)
-
-## Citation
-
-If you use the algorithms behind the software described in this repository in your research, please cite the corresponding paper (see the BibTeX entries in each subdirectory's README).
-
-## License
-
-The documentation content in this repository is released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) — please credit the source when reproducing or citing. Copyright of the paper PDFs belongs to the original authors and IEEE, and they are provided for study and reference only. The licensing terms for the software itself are governed by the license agreement actually provided by its distributor and are not covered by this repository's license.
